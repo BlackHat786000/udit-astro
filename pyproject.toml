@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "udit-astro"
+version = "0.1.0"
+description = "A Python library for precise Vedic astrological calculations using Swiss Ephemeris."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Udit" }
+]
+dependencies = [
+  "pyswisseph>=2.10.3.2"
+]
+keywords = ["astrology", "vedic", "jyotish", "swiss-ephemeris", "astronomy"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Astronomy"
+]
+
+[project.urls]
+Homepage = "https://github.com/your-org/udit-astro"
+Repository = "https://github.com/your-org/udit-astro"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/udit_astro"]
