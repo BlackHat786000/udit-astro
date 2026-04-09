@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-  { name = "Udit" }
+  { name = "Udit", email = "yadavudit786@gmail.com" }
 ]
 dependencies = [
   "pyswisseph>=2.10.3.2"
@@ -25,8 +25,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-org/udit-astro"
-Repository = "https://github.com/your-org/udit-astro"
+Homepage = "https://github.com/BlackHat786000/udit-astro"
+Repository = "https://github.com/BlackHat786000/udit-astro"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
